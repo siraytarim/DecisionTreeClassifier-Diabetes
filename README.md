@@ -2,7 +2,8 @@
 
 Bu proje, temel sağlık göstergelerini kullanarak bir bireyin diyabet hastası olup olmadığını tahmin etmek amacıyla geliştirilmiştir. Çalışmada Decision Tree algoritması kullanılmış ve veri ön işleme aşamalarına odaklanılarak %81 doğruluk (accuracy) oranına ulaşılmıştır.
 
-📊 Veri Seti Hakkında
+📊 # Veri Seti Hakkında
+
 Kullanılan veri seti, hastaların tıbbi geçmişlerini ve fiziksel ölçümlerini içermektedir:
 
 Glikoz, İnsülin, Kan Basıncı: Temel metabolik göstergeler.
@@ -20,7 +21,8 @@ Anomali Tespiti: İnsülin, Kan Basıncı ve BMI gibi sütunlarda biyolojik olar
 
 Eksik Veri Doldurma (Imputation): Bu 0 değerleri, hedef değişken olan Outcome (Diyabet Durumu) baz alınarak Medyan değerleri ile doldurulmuştur. Bu sayede sınıflar arasındaki karakteristik fark korunmuştur.
 
-Model ve Performans
+🤖 Model ve Performans
+
 Model olarak Scikit-learn kütüphanesinin DecisionTreeClassifier algoritması tercih edilmiştir.
 
 Model: Decision Tree Classifier
