@@ -1,4 +1,5 @@
-Decision Tree ile Diyabet Sınıflandırması
+## Decision Tree ile Diyabet Sınıflandırması
+
 Bu proje, temel sağlık göstergelerini kullanarak bir bireyin diyabet hastası olup olmadığını tahmin etmek amacıyla geliştirilmiştir. Çalışmada Decision Tree algoritması kullanılmış ve veri ön işleme aşamalarına odaklanılarak %81 doğruluk (accuracy) oranına ulaşılmıştır.
 
 📊 Veri Seti Hakkında
